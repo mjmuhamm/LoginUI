@@ -90,15 +90,15 @@ fun infoCheck(context: Context, email: String, password: String) : Boolean {
 
     when {
         email.isBlank() || !email.contains("@") || !email.contains(".") -> {
-            Toast.makeText(context, "Please enter a valid email", Toast.LENGTH_LONG).show()
+            Toast.makeText(context, "Please enter a valid email", Toast.LENGTH_SHORT).show()
         }
 
         password.isBlank() || password.length < 8 || !includeNumber || !includesCapitalLetter -> {
-            Toast.makeText(context, "Please enter a valid password", Toast.LENGTH_LONG).show()
+            Toast.makeText(context, "Please enter a valid password", Toast.LENGTH_SHORT).show()
         }
 
         else -> {
-            Toast.makeText(context, "Login Successful", Toast.LENGTH_LONG).show()
+            Toast.makeText(context, "Login Successful", Toast.LENGTH_SHORT).show()
             return true
         }
 

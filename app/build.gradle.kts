@@ -56,6 +56,4 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 
-    val navVersion = "2.9.0"
-    implementation("androidx.navigation:navigation-compose:$navVersion")
 }
