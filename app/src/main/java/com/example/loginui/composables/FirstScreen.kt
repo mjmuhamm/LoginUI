@@ -32,12 +32,13 @@ import androidx.compose.ui.unit.sp
 import kotlin.io.path.Path
 
 @Composable
-fun FirstScreen(onNavigate: () -> Unit = {}) {
+fun FirstScreen(onNavigate: () -> Unit) {
 
     var email by remember { mutableStateOf("") }
     var password by remember {mutableStateOf("")}
 
     val context = LocalContext.current
+
     Column(Modifier
         .fillMaxSize()
         .background(Color.White), horizontalAlignment = Alignment.CenterHorizontally) {
